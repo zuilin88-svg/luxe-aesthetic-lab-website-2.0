@@ -66,23 +66,23 @@ const DmkEnzymeTherapyEastMeadow: React.FC = () => {
             <div className="bg-white p-8 shadow-sm border-l-4 border-gold-400">
               <div className="flex justify-between items-baseline gap-4 mb-2">
                 <h3 className="font-serif text-2xl text-stone-900">Introduction Level</h3>
-                <span className="text-gold-600 font-serif text-xl">$275</span>
+                <span className="text-gold-600 font-serif text-xl">$299</span>
               </div>
               <p className="text-stone-600 font-light">Ideal for clients starting DMK enzyme therapy and looking to begin corrective skin revision.</p>
             </div>
             <div className="bg-white p-8 shadow-sm border-l-4 border-gold-500">
               <div className="flex justify-between items-baseline gap-4 mb-2">
                 <h3 className="font-serif text-2xl text-stone-900">Advanced Level</h3>
-                <span className="text-gold-600 font-serif text-xl">$315</span>
+                <span className="text-gold-600 font-serif text-xl">$350</span>
               </div>
               <p className="text-stone-600 font-light">Designed for clients who are ready for more targeted revision and stronger corrective support.</p>
             </div>
-            <div className="bg-stone-900 p-8 shadow-lg border-l-4 border-gold-500">
+            <div className="bg-white p-8 shadow-sm border-l-4 border-gold-500">
               <div className="flex justify-between items-baseline gap-4 mb-2">
-                <h3 className="font-serif text-2xl text-gold-200">Elite Level</h3>
-                <span className="text-gold-200 font-serif text-xl">$350</span>
+                <h3 className="font-serif text-2xl text-stone-900">Elite Level</h3>
+                <span className="text-gold-600 font-serif text-xl">From $399</span>
               </div>
-              <p className="text-stone-300 font-light">Our most advanced DMK treatment level, customized for deeper skin revision goals.</p>
+              <p className="text-stone-600 font-light">Our most advanced DMK treatment level, customized for deeper skin revision goals.</p>
             </div>
           </div>
         </section>
