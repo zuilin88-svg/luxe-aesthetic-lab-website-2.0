@@ -24,22 +24,6 @@ export const CONTACT_INFO = {
 
 export const SERVICES: Service[] = [
   {
-    id: "gold-hydro-facial",
-    title: "24K Gold Hydro Facial",
-    price: "$265",
-    category: "facial",
-    // Image: Golden aesthetic / Luxury facial
-    image: "/images/24k-gold-mask.png",
-    shortDescription: "A luxury-curated, multi-step rejuvenating facial designed to restore radiance, vitality, and overall skin balance.",
-    details: {
-      duration: "90 Minutes",
-      fullDescription: [
-        "The 24K Gold Hydro Facial is a luxury-curated, multi-step rejuvenating facial designed to restore radiance, vitality, and overall skin balance. This 90-minute professional treatment combines advanced hydro technology, gentle resurfacing acids, precision extractions, and luxury-selected active infusions to support visible skin renewal while preserving the integrity of the skin barrier.",
-        "Ideal for dull, fatigued, dehydrated, or congested skin, this facial delivers immediate luminosity while promoting long-term skin health through a refined, non-invasive approach."
-      ]
-    }
-  },
-  {
     id: "custom-facial",
     title: "Customized Facial",
     price: "$195",
