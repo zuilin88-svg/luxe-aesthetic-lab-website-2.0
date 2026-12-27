@@ -1,10 +1,11 @@
 import { Service, Review, FAQItem } from './types';
+export const SERVICE_BOOKING_LINKS: Record<string, string> = { "custom-facial": "https://www.vagaro.com/cl/m8v07iG3VzLFTdVlLa~gKl81jL0giBvBolrUJ210AG8=" , "glow-detox-facial": "https://www.vagaro.com/cl/1W5LhzUP0YV47f1B-X1LBg9vpNLvURSaUpDaHMer4QM=", "dmk-introduction": "https://www.vagaro.com/cl/bhIqmtT9UATEf2E9bFDv0sUHykJ10G1cUWsDSwqyvI8=", "dmk-advanced": "https://www.vagaro.com/cl/-S7b6cPQNarqRvmRlPGbXG8LYLIz73n9NRRnEcG3NBI=", "dmk-elite": "https://www.vagaro.com/cl/bUtMjdu2BeR-hE9QRQnfpATzrvyJkw4g89vfubfYUfE=", "ombre-brows": "https://www.vagaro.com/cl/m0Q4rzkPNfinnDCgUgIF64JVvgXWMRojr21A1x1Df~E=", "microblading": "https://www.vagaro.com/cl/E51NMjwTciWiFYMIvkp4MW6VqGgWwovmsRZLcQNu5ds="};
 
 export const SOCIAL_LINKS = {
   instagram: "https://www.instagram.com/luxeaestheticlab",
   tiktok: "https://www.tiktok.com/@luxeaestheticlab",
   facebook: "https://www.facebook.com/profile.php?id=100054359885549",
-  vagaro: "https://www.vagaro.com/luxeaestheticlab/services",
+    vagaro: "https://www.vagaro.com/luxeaestheticlab/services",
 };
 
 export const CONTACT_INFO = {
