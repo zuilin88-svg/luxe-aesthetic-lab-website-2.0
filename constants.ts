@@ -58,7 +58,7 @@ export const SERVICES: Service[] = [
   {
     id: "glow-detox-facial",
     title: "Glow Detox Facial",
-    price: "$150",
+    price: "$165",
     category: "facial",
     // Image: Fresh, clear skin / Water elements
     image: "/images/glow-detox.png",
@@ -73,7 +73,7 @@ export const SERVICES: Service[] = [
   {
     id: "dmk-skin-revision",
     title: "DMK Skin Revision",
-    price: "From $275",
+    price: "From $299",
     category: "specialty",
     // Image: Texture / Science of skin
     image: "/images/dmk-skin-revision.png",
