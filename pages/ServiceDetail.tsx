@@ -35,7 +35,7 @@ const ServiceDetail: React.FC = () => {
               <p className="text-stone-600 leading-relaxed max-w-2xl mx-auto font-light">
                 A professional, corrective facial that rebuilds, restores, and strengthens your skin at a cellular level. Using a specialized enzyme system, it targets acne, pigmentation, aging, and rosacea, while following the Remove, Build, Maintain, Protect principle for long-term skin health and radiance. Unlike regular facials, DMK works deep within the skin to deliver lasting results, not just temporary glow.
               </p>
-              <div className="mt-8 flex flex-wrap justify-center gap-3">{[["dmk-introduction", "Book Introduction Level"], ["dmk-advanced", "Book Advanced Level"], ["dmk-elite", "Book Elite Level"]].map(([key, label]) => <a key={key} href={SERVICE_BOOKING_LINKS[key]} target="_blank" rel="noopener noreferrer" className="inline-block bg-stone-900 text-white px-8 py-4 uppercase tracking-widest text-xs font-bold hover:bg-gold-500 transition-colors">{label}</a>a>)}</div>
+              <div className="mt-8 flex flex-wrap justify-center gap-3">{[["dmk-introduction", "Book Introduction Level"], ["dmk-advanced", "Book Advanced Level"], ["dmk-elite", "Book Elite Level"]].map(([key, label]) => <a key={key} href={SERVICE_BOOKING_LINKS[key]} target="_blank" rel="noopener noreferrer" className="inline-block bg-stone-900 text-white px-8 py-4 uppercase tracking-widest text-xs font-bold hover:bg-gold-500 transition-colors">{label}</a>)}</div>
            </div>
 
            {/* Intro Content Grid */}
@@ -126,7 +126,7 @@ const ServiceDetail: React.FC = () => {
                 <p className="text-stone-600 mb-8 font-light leading-relaxed">
                   Wake up with perfect brows every day. Our semi-permanent solutions are designed to enhance your natural shape, offering realistic, long-lasting results tailored to your bone structure and preferences.
                 </p>
-                <div className="flex flex-wrap gap-3">{[["ombre-brows", "Book Ombré Powder Brows"], ["microblading", "Book Microblading"]].map(([key, label]) => <a key={key} href={SERVICE_BOOKING_LINKS[key]} target="_blank" rel="noopener noreferrer" className="bg-stone-900 text-white text-center py-4 px-6 uppercase tracking-widest hover:bg-gold-500 transition-colors">{label}</a>a>)}</div>
+                <div className="flex flex-wrap gap-3">{[["ombre-brows", "Book Ombré Powder Brows"], ["microblading", "Book Microblading"]].map(([key, label]) => <a key={key} href={SERVICE_BOOKING_LINKS[key]} target="_blank" rel="noopener noreferrer" className="bg-stone-900 text-white text-center py-4 px-6 uppercase tracking-widest hover:bg-gold-500 transition-colors">{label}</a>)}</div>
               </div>
             </div>
 
