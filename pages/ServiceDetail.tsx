@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
-import { SERVICES, SOCIAL_LINKS, SERVICE_BOOKING_LINKS } from '../constants';
+import { SERVICES, SOCIAL_LINKS, SERVICE_BOOKING_LINKS, CONTACT_INFO } from '../constants';
 import { ArrowLeft, Clock } from 'lucide-react';
 
 const ServiceDetail: React.FC = () => {
@@ -100,9 +100,9 @@ const ServiceDetail: React.FC = () => {
            
            <div className="mt-12 text-center">
              <p className="text-stone-500 mb-4 text-sm">Not sure which level is right for you?</p>
-             <Link to="/about" className="text-stone-800 font-serif border-b border-stone-300 hover:text-gold-600 hover:border-gold-600 transition-colors">
+             <a href={`tel:${CONTACT_INFO.phone.replace(/[^\d+]/g, '')}`} className="text-stone-800 font-serif border-b border-stone-300 hover:text-gold-600 hover:border-gold-600 transition-colors">
                Contact us for guidance
-             </Link>
+             </a>
            </div>
         </div>
       </div>
